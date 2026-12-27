@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add as an alternate layout. Swipe up on an outlined star, heart or chess
+     piece to fill it. Mirror the gesture on the other end of the first or
+     second row to close a pair. -->
+<keyboard name="Marks and pairs" script="latin" locale_extra_keys="false" autocapitalisation="false">
+  <row>
+    <key width="1.5"  c="「" n="『" s="【"/>
+    <key width="1.75" c="☆" n="★" s="⋆"/>
+    <key width="1.75" c="♡" n="♥" s="❥"/>
+    <key width="1.75" c="✧" n="✦" s="✶"/>
+    <key width="1.75" c="❀" n="✿" s="❁"/>
+    <key width="1.5"  c="」" n="』" s="】"/>
+  </row>
+  <row>
+    <key width="1.25" c="☾" n="〈" s="《"/>
+    <key width="1.25" c="♔" n="♚" s="⚜"/>
+    <key width="1.25" c="♕" n="♛" s="👑"/>
+    <key width="1.25" c="♖" n="♜"/>
+    <key width="1.25" c="♗" n="♝"/>
+    <key width="1.25" c="♘" n="♞"/>
+    <key width="1.25" c="♙" n="♟"/>
+    <key width="1.25" c="☽" n="〉" s="》"/>
+  </row>
+  <row>
+    <key width="1.5"  role="action" c="shift" ne="loc capslock" se="loc tab" sw="loc esc"/>
+    <key width="1.75" c="◦" n="•" s="·"/>
+    <key width="1.75" c="─" n="━" s="═"/>
+    <key width="1.75" c="◇" n="◆" s="❖"/>
+    <key width="1.75" c="☐" n="☑" s="☒"/>
+    <key width="1.5"  role="action" c="backspace" ne="delete"/>
+  </row>
+</keyboard>
