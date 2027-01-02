@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<keyboard name="S11 Ultra · DE 123 RDP v47" script="latin" bottom_row="false" embedded_number_row="true" locale_extra_keys="false" autocapitalisation="false">
+<keyboard name="S11 Ultra · DE 123 RDP v48" script="latin" bottom_row="false" embedded_number_row="true" locale_extra_keys="false" autocapitalisation="false">
   <row height="0.56">
     <key c="esc" shift="1.1" nw="removed" ne="removed" sw="removed" se="removed" />
     <key c="~" nw="removed" ne="removed" sw="removed" se="removed" />
@@ -10,7 +10,7 @@
     <key c="7" shift="12.3" nw="removed" ne="removed" sw="removed" se="removed" />
     <key c="8" nw="removed" ne="removed" sw="removed" se="removed" />
     <key c="9" nw="removed" ne="removed" sw="removed" se="removed" />
-    <key c="*" ne="×" nw="removed" sw="removed" se="removed" />
+    <key c="*" ne="×" nw="•" sw="removed" se="removed" />
     <key c="/" ne="÷" nw="removed" sw="removed" se="removed" />
     <key c="%" nw="removed" ne="removed" sw="removed" se="removed" />
   </row>
