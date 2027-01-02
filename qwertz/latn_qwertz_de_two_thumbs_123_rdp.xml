@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<keyboard name="S11 Ultra · DE 123 RDP v47" script="latin" bottom_row="false" embedded_number_row="true" locale_extra_keys="false" autocapitalisation="false">
+  <row height="0.56">
+    <key c="esc" shift="1.1" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="~" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="(" ne="[" se="﹛:'{'" nw="removed" sw="removed" />
+    <key c="7" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="8" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="9" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="7" shift="12.3" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="8" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="9" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="*" ne="×" nw="removed" sw="removed" se="removed" />
+    <key c="/" ne="÷" nw="removed" sw="removed" se="removed" />
+    <key c="%" nw="removed" ne="removed" sw="removed" se="removed" />
+  </row>
+  <row height="0.56">
+    <key c="€" shift="1.1" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="$" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c=")" ne="]" se="﹜:'}'" nw="removed" sw="removed" />
+    <key c="4" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="5" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="6" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="4" shift="12.3" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="5" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="6" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="-" nw="\" ne="/" sw="_" se="+" width="2" />
+    <key c="=" nw="﹏:'_'" ne="removed" sw="removed" se="removed" />
+  </row>
+  <row height="0.56">
+    <key c="@" shift="1.1" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="#" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="&amp;" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="1" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="2" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="3" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="1" shift="12.3" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="2" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="3" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="⌦:delete" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="config" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="backspace" nw="removed" ne="removed" sw="removed" se="removed" />
+  </row>
+  <row height="0.56">
+    <key c="capslock" shift="1.1" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="ABC:switch_backward" n="&#x200B;:switch_forward,switch_forward" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="shift" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="0" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="," nw="﹔:';'" ne="﹕:':'" sw="removed" se="removed" />
+    <key c="." nw="﹗:'!'" ne="﹖:'?'" sw="removed" se="|" />
+    <key c="space" w="cursor_left" e="cursor_right" shift="12.3" width="2" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="0" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="﹕:':'" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="change_method" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key c="enter" nw="removed" ne="removed" sw="removed" se="removed" />
+    <key shift="1.09" width="0.01" nw="removed" ne="removed" sw="removed" se="removed" />
+  </row>
+  <modmap>
+  </modmap>
+</keyboard>
